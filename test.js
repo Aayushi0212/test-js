@@ -1,7 +1,7 @@
 console.log("Aayushi")
 console.log("My Name is XYZ");
 console.log("I live in XYZ");
-console.log("I leran Java Script");
+console.log("I learn Java Script");
 
 
 let age = 17;
